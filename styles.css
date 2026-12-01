@@ -958,3 +958,7 @@ strong.golden{color:var(--maroon);font-weight:750}
 .ph-media small{display:block;margin-top:6px;font-weight:400;color:var(--ink2);font-size:13px}
 .video-ph{aspect-ratio:16/9;margin-top:20px}
 .fact-dl{margin-top:28px}
+
+/* brand font: Barlow only */
+:root{--sans:"Barlow","Aptos",Arial,system-ui,sans-serif;--mono:"Barlow","Aptos",Arial,system-ui,sans-serif}
+button,input,select,textarea{font-family:inherit}
