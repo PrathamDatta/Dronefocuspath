@@ -983,3 +983,11 @@ h1,h2,h3,h4{color:var(--maroon)}                       /* Derospace Purple: head
 .dcard.dc-hi .b-flow span{color:#fff}
 .dcard.dc-hi .b-kind{color:var(--skyl)}
 .news-draft,.news-meta i{color:#8A5A00!important}
+
+/* ---------- client additions: longer headline, team photos ---------- */
+.hero3-title.hero3-long{font-size:clamp(32px,3.9vw,58px);line-height:1.08;letter-spacing:-.035em;max-width:17ch}
+@media(max-width:900px){.hero3-title.hero3-long{max-width:none}}
+.m-photo{display:block;width:100%;max-width:250px;height:auto;aspect-ratio:5/4;object-fit:cover;margin:0 auto 22px;border-radius:12px;background:#fff}
+.lead-sub{font-style:italic;color:var(--ink2);font-size:18px;margin:-12px 0 24px}
+.lead-photo{margin:0 auto 56px;max-width:860px}
+.lead-photo img{display:block;width:100%;height:auto;border-radius:var(--r)}
