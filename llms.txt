@@ -5,7 +5,7 @@
 Key facts:
 - Tagline: Mission Systems for the UAV Era. Built in India, for the world.
 - DeroMiC: patent pending (Indian Patent Application 202541104086 A). Not a ground station; the infrastructure underneath ground stations, fleet dashboards and UTM tools.
-- dXcale: patent pending (published application). Complete UAV system in one backpack carried by one operator. Specifications are to be confirmed; field trials open to early partners.
+- dXcale: patent pending (published application). Complete UAV system in one backpack carried by one operator. Supplied values: 2.7 kg, 25 min endurance, 3 km range; field trials open to early partners.
 - Dronocation: DGCA-authorised RPTO. Participants get 12 months of digital learning platform access.
 - Contact: contact@derospacesystems.com
 
