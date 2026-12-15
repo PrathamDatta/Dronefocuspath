@@ -192,8 +192,8 @@ if(cyc&&!reduce){
   tx(svg,hub.x,hub.y+72,'NO SHARED PICTURE','e-q');
 
   var stage=$('#ecoStage'),b1=$('#swToday'),b2=$('#swUnified'),th=$('.switch-thumb'),cap=$('#ecoCap');
-  var txt={today:'<b>No shared picture.</b> Multiple OEMs, multiple controllers, multiple ground stations. Nothing reaches central command.',
-           unified:'<b>One unified operating picture.</b> Every organisation, OEM and location is linked into DeroMiC and visible to central command.'};
+  var txt={today:'Current ecosystem: multiple OEMs, multiple controllers, multiple ground stations, no shared unified picture.',
+           unified:'Our solution: one unified operating picture across OEMs, organisations and locations.'};
   function setMode(m){
     stage.dataset.mode=m;cap.innerHTML=txt[m];
     b1.setAttribute('aria-selected',m==='today');b2.setAttribute('aria-selected',m==='unified');
@@ -209,15 +209,17 @@ if(cyc&&!reduce){
 /* ---------- compare slider ---------- */
 (function(){
   var c=$('#compare'),h=$('#handle');if(!c)return;
+  var capN=$('#capNote');
+  function cap(p){if(capN)capN.textContent=p<50?capN.dataset.dx:capN.dataset.conv}
   function set(p){p=Math.max(2,Math.min(98,p));c.style.setProperty('--p',p+'%');h.setAttribute('aria-valuenow',Math.round(p))}
-  function move(e){var r=c.getBoundingClientRect();set((e.clientX-r.left)/r.width*100)}
+  function move(e){var r=c.getBoundingClientRect();var p=(e.clientX-r.left)/r.width*100;set(p);cap(p)}
   var drag=false;
   c.addEventListener('pointerdown',function(e){drag=true;c.setPointerCapture(e.pointerId);move(e)});
   c.addEventListener('pointermove',function(e){if(drag)move(e)});
   c.addEventListener('pointerup',function(){drag=false});c.addEventListener('pointercancel',function(){drag=false});
   h.addEventListener('keydown',function(e){
     var v=+h.getAttribute('aria-valuenow');
-    if(e.key==='ArrowLeft'){set(v-5);e.preventDefault()}if(e.key==='ArrowRight'){set(v+5);e.preventDefault()}
+    if(e.key==='ArrowLeft'){set(v-5);cap(v-5);e.preventDefault()}if(e.key==='ArrowRight'){set(v+5);cap(v+5);e.preventDefault()}
   });
   if(!reduce)once('#compare',function(){var t0=null;(function s(t){if(!t0)t0=t;var p=(t-t0)/1800;if(p<1&&!drag){set(50+Math.sin(p*Math.PI*2)*30*(1-p));requestAnimationFrame(s)}else set(50)})(performance.now())},.6);
 })();

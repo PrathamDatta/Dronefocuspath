@@ -1004,3 +1004,6 @@ h1,h2,h3,h4{color:var(--maroon)}                       /* Derospace Purple: head
 /* ---------- client change: dXcale figures from the brochure ---------- */
 .spec>div.has-v::after{content:none}
 .spec>div.has-v dd{opacity:1;font-size:19px;font-weight:700;color:var(--ink)}
+
+/* client wording: long DeroMiC intro heading */
+.h2m.h2m-long{font-size:clamp(26px,2.5vw,34px);line-height:1.2}
