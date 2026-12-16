@@ -171,7 +171,7 @@ if(cyc&&!reduce){
     oems.forEach(function(m,mi){
       var cx=O.x+45+mi*80,cy=O.y+88,id='gp'+oi+mi;
       var og=el('g',{'class':'e-oem'},g);
-      el('circle',{cx:cx,cy:cy,r:25},og);tx(og,cx,cy,(m==='n'?'… ':'')+'OEM '+m);
+      el('circle',{cx:cx,cy:cy,r:25},og);tx(og,cx,cy,(m==='n'?'OEM…':'OEM ')+m);
       var gg=el('g',{'class':'e-gcsg'},g);
       el('rect',{x:cx-18,y:cy+44,width:36,height:16,fill:'none','class':'e-link bad'},gg);
       tx(gg,cx,cy+56,'GCS','e-loc');
