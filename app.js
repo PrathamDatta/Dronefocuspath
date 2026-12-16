@@ -192,7 +192,7 @@ if(cyc&&!reduce){
   tx(h,hub.x,hub.y-4,'Central command','t0');tx(h,hub.x,hub.y+17,'No shared picture','sm t0');
   tx(h,hub.x,hub.y-4,'Our solution','u');tx(h,hub.x,hub.y+17,'One unified operating picture','sm u');
   /* dots and an empty box: there can be more than one central command */
-  for(var k=0;k<4;k++)el('circle',{cx:hub.x+112+k*12,cy:hub.y,r:2.6,'class':'dot'},h);
+  for(var k=0;k<4;k++)el('circle',{cx:hub.x+112+k*12,cy:box.y+box.height-3,r:2.6,'class':'dot'},h);
   el('rect',{x:hub.x+170,y:box.y,width:box.width,height:box.height,rx:box.rx,'class':'more'},h);
 
   var stage=$('#ecoStage'),b1=$('#swToday'),b2=$('#swUnified'),th=$('.switch-thumb'),cap=$('#ecoCap');
