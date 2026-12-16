@@ -186,10 +186,11 @@ if(cyc&&!reduce){
     });
   });
   var h=el('g',{'class':'e-hub'},g3);
-  el('circle',{cx:hub.x,cy:hub.y,r:42,'class':'ring'},h);
-  el('circle',{cx:hub.x,cy:hub.y,r:42,'class':'core'},h);
-  tx(h,hub.x,hub.y+2,'DeroMiC');tx(h,hub.x,hub.y+18,'CENTRAL COMMAND','sm');
-  tx(svg,hub.x,hub.y+72,'NO SHARED PICTURE','e-q');
+  var box={x:hub.x-100,y:hub.y-35,width:200,height:70,rx:6};
+  el('rect',Object.assign({'class':'e-ring'},box),h);
+  el('rect',Object.assign({'class':'core'},box),h);
+  tx(h,hub.x,hub.y-4,'Central command','t0');tx(h,hub.x,hub.y+17,'No shared picture','sm t0');
+  tx(h,hub.x,hub.y-4,'Our solution','u');tx(h,hub.x,hub.y+17,'One unified operating picture','sm u');
 
   var stage=$('#ecoStage'),b1=$('#swToday'),b2=$('#swUnified'),th=$('.switch-thumb'),cap=$('#ecoCap');
   var txt={today:'Current ecosystem: multiple OEMs, multiple controllers, multiple ground stations, no shared unified picture.',
