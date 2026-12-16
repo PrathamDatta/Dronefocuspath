@@ -168,11 +168,10 @@ if(cyc&&!reduce){
     tx(g,O.x+18,O.y+28,'Operator Organisation '+O.n,'t');
     tx(g,O.x+18,O.y+46,'Multiple OEMs','s t0');
     tx(g,O.x+18,O.y+46,'Multiple OEMs · one unified view','s u');
-    tx(g,O.x+165,O.y+89,'…','e-more');
     oems.forEach(function(m,mi){
       var cx=O.x+45+mi*80,cy=O.y+88,id='gp'+oi+mi;
       var og=el('g',{'class':'e-oem'},g);
-      el('circle',{cx:cx,cy:cy,r:19},og);tx(og,cx,cy,'OEM '+m);
+      el('circle',{cx:cx,cy:cy,r:19},og);tx(og,cx,cy,(m==='n'?'…':'')+'OEM '+m);
       var gg=el('g',{'class':'e-gcsg'},g);
       el('rect',{x:cx-18,y:cy+44,width:36,height:16,fill:'none','class':'e-link bad'},gg);
       tx(gg,cx,cy+56,'GCS','e-loc');
