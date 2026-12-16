@@ -154,24 +154,24 @@ if(cyc&&!reduce){
   var svg=$('#ecoSvg');if(!svg)return;
   var hub={x:450,y:230};
   var orgs=[
-    {n:'A',x:10,y:10,o:[[1,1],[2,2],[3,3]]},
-    {n:'B',x:640,y:10,o:[[2,4],[4,5],[5,6]]},
-    {n:'C',x:10,y:280,o:[[1,7],[3,8],[6,9]]},
-    {n:'D',x:640,y:280,o:[[4,10],[5,11],[6,12]]}
+    {n:'A',x:10,y:10},
+    {n:'B',x:640,y:10},
+    {n:'C',x:10,y:280},
+    {n:'N',x:640,y:280}
   ];
+  var oems=['1','2','n'];
   function tx(p,x,y,s,c){var t=el('text',{x:x,y:y,'class':c||''},p);t.textContent=s;return t}
   var g1=el('g',{},svg),g2=el('g',{},svg),g3=el('g',{},svg);
   orgs.forEach(function(O,oi){
     var g=el('g',{'class':'e-org'},g1);
     el('rect',{x:O.x,y:O.y,width:250,height:170},g);
     tx(g,O.x+18,O.y+28,'Operator Organisation '+O.n,'t');
-    tx(g,O.x+18,O.y+46,'3 OEMs · 3 controllers · 3 GCS','s t0');
-    tx(g,O.x+18,O.y+46,'3 OEMs · one unified view','s u');
-    O.o.forEach(function(m,mi){
+    tx(g,O.x+18,O.y+46,'Multiple OEMs','s t0');
+    tx(g,O.x+18,O.y+46,'Multiple OEMs · one unified view','s u');
+    oems.forEach(function(m,mi){
       var cx=O.x+45+mi*80,cy=O.y+88,id='gp'+oi+mi;
       var og=el('g',{'class':'e-oem'},g);
-      el('circle',{cx:cx,cy:cy,r:19},og);tx(og,cx,cy,'OEM '+m[0]);
-      tx(g,cx,cy+34,'Loc '+m[1],'e-loc');
+      el('circle',{cx:cx,cy:cy,r:19},og);tx(og,cx,cy,'OEM '+m);
       var gg=el('g',{'class':'e-gcsg'},g);
       el('rect',{x:cx-18,y:cy+44,width:36,height:16,fill:'none','class':'e-link bad'},gg);
       tx(gg,cx,cy+56,'GCS','e-loc');
