@@ -281,6 +281,7 @@ a.chip:hover b{background:#fff;color:var(--maroon)}
 [data-mode="unified"] .e-pulse{opacity:1}
 [data-mode="unified"] .e-q{opacity:0}
 [data-mode="today"] .e-org .s.u,[data-mode="unified"] .e-org .s.t0{opacity:0}
+.e-more{font-size:20px;font-weight:700;fill:#fff!important;text-anchor:middle}
 [data-mode="today"] .e-hub text.u,[data-mode="unified"] .e-hub text.t0{opacity:0}
 @keyframes ringp{0%{transform:scale(1);opacity:.9}100%{transform:scale(1.3,1.6);opacity:0}}
 
