@@ -256,7 +256,7 @@ a.chip:hover b{background:#fff;color:var(--maroon)}
 .e-org .t{font-size:13px;font-weight:700;fill:#fff!important}
 .e-org .s{font-size:10.5px;fill:#D9C0D0!important;font-family:var(--mono)!important;transition:opacity .4s}
 .e-oem circle{fill:#5A1545;stroke:#FFFFFF88;stroke-width:1.3;transition:stroke .5s,fill .5s}
-.e-oem text{font-size:9.5px;font-weight:700;text-anchor:middle;dominant-baseline:central;fill:#fff!important}
+.e-oem text{font-size:10.5px;font-weight:700;text-anchor:middle;dominant-baseline:central;fill:#fff!important}
 .e-loc{font-size:9px;fill:#CDB0C3!important;text-anchor:middle;font-family:var(--mono)!important}
 .e-link{fill:none;stroke-width:1.6}
 .e-link.bad{stroke:var(--coral);stroke-dasharray:3 4;opacity:.9;transition:opacity .5s}

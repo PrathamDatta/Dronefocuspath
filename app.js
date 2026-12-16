@@ -171,13 +171,13 @@ if(cyc&&!reduce){
     oems.forEach(function(m,mi){
       var cx=O.x+45+mi*80,cy=O.y+88,id='gp'+oi+mi;
       var og=el('g',{'class':'e-oem'},g);
-      el('circle',{cx:cx,cy:cy,r:19},og);tx(og,cx,cy,(m==='n'?'…':'')+'OEM '+m);
+      el('circle',{cx:cx,cy:cy,r:25},og);tx(og,cx,cy,(m==='n'?'… ':'')+'OEM '+m);
       var gg=el('g',{'class':'e-gcsg'},g);
       el('rect',{x:cx-18,y:cy+44,width:36,height:16,fill:'none','class':'e-link bad'},gg);
       tx(gg,cx,cy+56,'GCS','e-loc');
       var top=O.y<100;
       var d='M'+cx+' '+(top?cy+19:cy-19)+' Q '+((cx+hub.x)/2)+' '+(top?cy+110:cy-110)+' '+(hub.x+(cx<hub.x?-30:30))+' '+(hub.y+(top?-28:28));
-      d='M'+cx+' '+(cy-19)+' Q '+((cx+hub.x)/2)+' '+(top?cy-70:cy+80)+' '+(hub.x+(cx<hub.x?-30:30))+' '+(hub.y+(top?-28:28));
+      d='M'+cx+' '+(cy-25)+' Q '+((cx+hub.x)/2)+' '+(top?cy-70:cy+80)+' '+(hub.x+(cx<hub.x?-30:30))+' '+(hub.y+(top?-28:28));
       var p=el('path',{d:d,id:id,'class':'e-link good'},g2);
       var L=p.getTotalLength();p.style.setProperty('--len',L);p.style.setProperty('--ld',(oi*.12+mi*.08)+'s');
       var c=el('circle',{r:3,'class':'e-pulse'},g3);
